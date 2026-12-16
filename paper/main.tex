@@ -37,11 +37,12 @@
 
 \title[Rational Kummer Spectral Bounds]{%
   Rational Kummer Spectral Bounds:\\
-  Lebesgue--Nagell, Generalized Pillai, Exponent-$2$ Fermat--Catalan,\\
-  Leyland Perfect Powers, and Cullen--Woodall Numbers}
+  Lebesgue--Nagell, Generalized Pillai, Exponent-$2$\\
+  Fermat--Catalan, Leyland Perfect Powers, and Cullen--Woodall Numbers}
 
-\author{}
-\date{December 15, 2026}
+\author{Minh Khoa Pham}
+\address{Independent researcher}
+\date{December 16, 2026}
 
 \subjclass[2020]{Primary 11D61, 11J87; Secondary 11D41, 11N25, 11Y50}
 \keywords{Lebesgue--Nagell equation, Pillai's conjecture, Fermat--Catalan equation, Leyland numbers, Cullen and Woodall numbers, Kummer extensions, Erd\H{o}s--Mollin--Walsh spectral inequality}
@@ -49,9 +50,9 @@
 \begin{document}
 
 \begin{abstract}
-Assuming Theorem~3.5 (together with Lemmas~15.8--15.12) of the December~14, 2026 manuscript on the Erd\H{o}s--Mollin--Walsh conjecture~\cite{EMW26}, we extend the pure degree-$12$ Kummer spectral method over $F = \Q(\sqrt{3})$ from integer shifts $A - \varepsilon$ to general coprime rational Kummer coordinates $z^{12} = \varepsilon A/D$, $z^{12} - 1 = \varepsilon B/D$ with $A > D \ge 1$, $\gcd(A, D) = 1$, $\varepsilon \in \{+1,-1\}$, and $B = A - \varepsilon D \ge 1$. Remarkably, the finite-place contribution $\frac{1}{12}\log D$ cancels $-\frac{1}{12}\log D$ from the archimedean places, preserving the split height $\spht = \frac{1}{12}\log A + \frac{1}{2}\log(1 + (A/D)^{-1/6})$, while inversion $z_0 = 1/z$ gives symmetric local $12$-defects $\Delta_{12}(A) + \Delta_{12}(D)$ at primes dividing $A$ or $D$.
+Assuming Theorem~3.5 (together with Lemmas~15.8--15.12) of the December~14, 2026 manuscript on the Erd\H{o}s--Mollin--Walsh conjecture~\cite{EMW26}, we extend the pure degree-$12$ Kummer spectral method over $F = \Q(\sqrt{3})$ from integer shifts $A - \varepsilon$ to general coprime rational Kummer coordinates $z^{12} = \varepsilon A/D$, $z^{12} - 1 = \varepsilon B/D$ with $A > D \ge 1$, $\gcd(A, D) = 1$, $\varepsilon \in \{+1,-1\}$, and $B = A - \varepsilon D \ge 1$. At the finite places, the contribution $\frac{1}{12}\log D$ cancels $-\frac{1}{12}\log D$ from the archimedean places identically, preserving the split height $\spht = \frac{1}{12}\log A + \frac{1}{2}\log(1 + (A/D)^{-1/6})$, while the inversion $z_0 = 1/z$ produces symmetric local $12$-defects $\Delta_{12}(A) + \Delta_{12}(D)$ at primes dividing $A$ or $D$.
 
-As consequences---every result depending solely on~\cite[Theorem~3.5]{EMW26} and published classical theorems---we prove:
+From this single rational Kummer inequality, using only~\cite[Theorem~3.5]{EMW26} and published classical theorems, we obtain:
 \begin{enumerate}[label=\textup{(\roman*)}, leftmargin=2em]
   \item \emph{Lebesgue--Nagell equations:} For every odd prime $p$, the only integer solutions to $x^2 - 2 = y^p$ are $(x, y) = (\pm 1, -1)$ (combining our analytic bound for $p \ge 11$ with the unconditional classification for $3 \le p \le 13$ of Katz and Pratt~\cite{KatzPratt2026}); moreover, for every fixed nonzero integer $D_0$, all coprime solutions to $x^2 + D_0 = y^p$ with $p \ge 8$ satisfy an explicit uniform bound $|y|^p \le \max\bigl(10^{20}|D_0|^2,\, \exp(6093 + 912\log\rad_{>3}(D_0))\bigr)$.
   \item \emph{Generalized Pillai's conjecture:} For any fixed positive integers $a, b, c$, the equation $a x^n - b y^m = c$ has only finitely many solutions in integers $x, y, m, n \ge 2$ with $(m, n) \ne (2, 2)$, effectively bounded in all cases and explicitly bounded whenever $\max(m, n) \ge 8$.
@@ -81,17 +82,17 @@ so that any $m$-full positive integer $N$ satisfies $\Delta_{12}(N) \le \rho_m \
 
 In~\cite{EMW26}, the first-order spectral height inequality over $F = \Q(\sqrt{3})$ (Theorem~3.5 of~\cite{EMW26}) is applied to the degree-$12$ Chebyshev cover $z^6 - z^{-6} = 2i(N/D)$ to resolve the Erd\H{o}s--Mollin--Walsh conjecture on consecutive powerful triples. In our companion paper on integer Kummer shifts ($D = 1$, $z^{12} = \varepsilon A$), replacing the Chebyshev cover by a pure degree-$12$ Kummer cover eliminates all square-root ramification defects at simple prime factors of $A - \varepsilon$ while retaining the leading split height $\frac{1}{12}\log A$.
 
-The purpose of the present paper is to develop the \emph{rational} Kummer coordinate
+In this paper we pass to the \emph{rational} Kummer coordinate
 \begin{equation}\label{eq:rat-kummer}
   z^{12} = \varepsilon \frac{A}{D}, \qquad z^{12} - 1 = \varepsilon \frac{B}{D},
 \end{equation}
-where $A > D \ge 1$ are coprime positive integers, $\varepsilon \in \{+1,-1\}$, and $B = A - \varepsilon D \ge 1$. Two structural features make~\eqref{eq:rat-kummer} unexpectedly sharp for ternary exponential Diophantine equations:
+where $A > D \ge 1$ are coprime positive integers, $\varepsilon \in \{+1,-1\}$, and $B = A - \varepsilon D \ge 1$. Two structural symmetries of~\eqref{eq:rat-kummer} drive all applications below:
 \begin{enumerate}[label=\textup{(\arabic*)}, leftmargin=2em]
   \item \emph{Height cancellation.} At the archimedean places, $|\iota(z)| = (A/D)^{1/12}$ contributes $\frac{1}{12}\log(A/D) + \frac{1}{2}\log(1 + (A/D)^{-1/6})$. At finite places $v \mid p$ with $p \mid D$, unimodularity of the change-of-frame matrix $P_0$ gives $\|L(z)\|_v = |z|_v = p^{v_p(D)/12}$, whose sum over all $v$ is $\frac{1}{12}\log D$. The two $\log D$ terms cancel identically, yielding $\spht([L(z)]) = \frac{1}{12}\log A + \frac{1}{2}\log(1 + (A/D)^{-1/6})$, which depends on $D$ only through the bounded ratio $(A/D)^{-1/6} < 1$.
   \item \emph{Symmetric local defects via inversion.} At places $v \mid p$ with $p \mid D$, setting $z_0 = 1/z$ satisfies $z_0^{12} = \varepsilon D/A \in \Z_p$ (since $\gcd(A, D) = 1$) and $(z_0, 1) J_0 P_0 = z^{-1} L(z)$. Thus primes dividing $D$ incur the exact same $12$-defect formula as primes dividing $A$, concentrating all inactive defects outside $\{2, 3\}$ onto $\Delta_{12}(A) + \Delta_{12}(D)$.
 \end{enumerate}
 
-The resulting Master Rational Kummer Inequality (Theorem~\ref{thm:master-rat}) acts as an explicit weak form of the $abc$ inequality tailored to equations in which one term ($B$) is powerful or nearly powerful and the other two terms ($A, D$) have small $12$-defects. This immediately captures five classical Diophantine families:
+Thus, the Master Rational Kummer Inequality (Theorem~\ref{thm:master-rat}) acts as an explicit, restricted $abc$-type inequality tuned to ternary relations in which one term ($B$) is powerful or nearly powerful while the other two ($A$ and $D$) carry small $12$-defects. Once cast in this coordinate, five seemingly separate Diophantine families collapse into corollaries of the same inequality:
 \begin{itemize}[leftmargin=2em]
   \item The \emph{Lebesgue--Nagell equation} $x^2 - 2 = y^p$ (odd prime $p$), recently reduced by Katz and Pratt~\cite{KatzPratt2026} to the open window $17 \le p \le 911$ (with $y > 10^{1000}$), together with the generalized family $x^2 + D_0 = y^p$ ($p \ge 8$);
   \item \emph{Generalized Pillai's conjecture}~\cite{Pillai1936,Pillai1945}, asking for finiteness of solutions to $a x^n - b y^m = c$ in integers $x, y, m, n \ge 2$ with $(m, n) \ne (2, 2)$;
@@ -101,7 +102,7 @@ The resulting Master Rational Kummer Inequality (Theorem~\ref{thm:master-rat}) a
 \end{itemize}
 
 \begin{remark}[Conditional dependence on~\cite{EMW26}]\label{rem:conditional}
-Every theorem and corollary in this paper is proved \emph{assuming Theorem~3.5 (together with Lemmas~15.8--15.12) of~\cite{EMW26}}, whose proof in~\cite{EMW26} relies on the companion preprints~\cite{EMW26-42,EMW26-43} of the same December~14, 2026 series. Those manuscripts are currently unrefereed, and we do not claim an independent verification of~\cite[Theorem~3.5]{EMW26}. Crucially, no result in this paper relies on any other unrefereed preprint: in particular, the sixth-power $k = 2$ locus in Corollary~\ref{cor:leyland} is resolved using the published theorems of Euler~\cite{Euler1770} (see~\cite{Cohen2007}) and Bennett--Chen~\cite{BennettChen2012}. Every step from~\cite[Theorem~3.5]{EMW26} to Theorem~\ref{thm:master-rat} and Corollaries~\ref{cor:ln}--\ref{cor:cw} is proved in full below, and all numerical bounds and finite exclusions are certified by reproducible ancillary scripts (Section~\ref{sec:comp}).
+Every theorem and corollary in this paper is proved \emph{assuming Theorem~3.5 (together with Lemmas~15.8--15.12) of~\cite{EMW26}}, whose proof in~\cite{EMW26} relies on the companion preprints~\cite{EMW26-42,EMW26-43} of the same December~14, 2026 series. Those manuscripts are currently unrefereed, and we do not claim an independent verification of~\cite[Theorem~3.5]{EMW26}. No result in this paper relies on any other unrefereed preprint: in particular, the sixth-power $k = 2$ locus in Corollary~\ref{cor:leyland} is resolved using the published theorems of Euler~\cite{Euler1770} (see~\cite{Cohen2007}) and Bennett--Chen~\cite{BennettChen2012}. Every step from~\cite[Theorem~3.5]{EMW26} to Theorem~\ref{thm:master-rat} and Corollaries~\ref{cor:ln}--\ref{cor:cw} is proved in full below, and all numerical bounds and finite exclusions are certified by the accompanying ancillary scripts (Section~\ref{sec:comp}).
 \end{remark}
 
 \section{The Master Rational Kummer Spectral Inequality}\label{sec:master}
@@ -144,7 +145,8 @@ Then for either quadratic interval~\eqref{eq:intervals},
 \begin{equation}\label{eq:master-rat}
 \begin{aligned}
   &\sum_{\substack{p > 3 \\ m_p \ge 2}} m_p J_{m_p}\log p + \one_{m_3 \ge 2}(m_3 - 1)J_{2(m_3 - 1)}\log 3 + \one_{m_2 \ge 4}(m_2 - 2)J_\infty \log 2 - R\sum_p \Delta_p \log p \\
-  &\qquad \le R\!\left(\frac{1}{6}\log A + \log\!\left(1 + \left(\frac{A}{D}\right)^{-1/6}\right) + \log\!\left(\frac{k}{2}\right) + B_{\mathrm{int}} + \log 12 + 4\Theta\right) + \one_{k=2}\frac{4s_*}{M + M^{-1}}S_{\mathrm{act}},
+  &\quad \le R\!\left(\frac{1}{6}\log A + \log\!\left(1 + \left(\frac{A}{D}\right)^{-1/6}\right) + \log\!\left(\frac{k}{2}\right) + B_{\mathrm{int}} + \log 12 + 4\Theta\right) \\
+  &\qquad + \one_{k=2}\frac{4s_*}{M + M^{-1}}S_{\mathrm{act}},
 \end{aligned}
 \end{equation}
 where the local defect bounds $\Delta_p$ are given by:
@@ -174,7 +176,7 @@ To verify~\eqref{eq:k2-rat}, suppose $z \in K^\times = \Q(i,\sqrt{3})^\times$ sa
 Fix any complex embedding $\iota : E \hookrightarrow \C$ and use $\iota(P_0)$ for all $k$ conjugate rows $\tau(L(z))$ ($\tau \in \Gal(E/F)$) as in~\cite[Definition~15.5]{EMW26}. Because $\tau(z)^{12} = \varepsilon A/D$, every conjugate satisfies $|\iota(\tau z)| = (A/D)^{1/12} = M > 1$.
 \begin{itemize}[leftmargin=2em]
   \item For $\tau \in \Gal(E/K)$, $\tau(P_0) = P_0$, so $\iota(\tau(L(z))) = (\iota(\tau z), 1)\iota(P_0)$ has split ratio $t_\tau = \iota(\tau z)$ of modulus $M$.
-  \item For $\tau \in \Gal(E/F) \setminus \Gal(E/K)$, $\tau(\zeta) = \zeta^{-1}$, so $\tau(P_0) = J_0 P_0$ and $\iota(\tau(L(z))) = \iota(\tau z)(\iota(\tau z)^{-1}, 1)\iota(P_0)$ has split ratio $t_\tau = \iota(\tau z)^{-1}$ of modulus $M^{-1}$.
+  \item For $\tau \in \Gal(E/F) \setminus \Gal(E/K)$, $\tau(\zeta) = \zeta^{-1}$, so $\tau(P_0) = J_0 P_0$; writing $\iota(\tau(L(z))) = \iota(\tau z)(\iota(\tau z)^{-1}, 1)\iota(P_0)$ gives split ratio $t_\tau = \iota(\tau z)^{-1}$ of modulus $M^{-1}$.
 \end{itemize}
 Since both moduli $M > 1$ and $M^{-1} < 1$ occur, $\operatorname{rank} T_\lambda = 2$ for every nonzero integral representative $\lambda = \gamma L(z)$ ($\gamma \in E^\times$, $\lambda \in \OO_E^2$). If $c \in \Gal(E/F) \setminus \Gal(E/K)$ denotes the complex conjugation induced by $\iota$, checking both cosets yields $t_{c\tau} = 1/\overline{t_\tau}$ for all $\tau$, so the multiset $\{t_\tau\}$ is invariant under $t \mapsto 1/\bar{t}$ at every embedding $\iota$, matching the hypotheses of~\cite[Lemmas~15.8--15.9]{EMW26}.
 
@@ -187,9 +189,11 @@ For the off-diagonal entry $\omega$ of $H = \frac{2}{k}\sum_\tau \frac{(t_\tau, 
 \medskip
 \noindent\textbf{Step 3. Split height.}
 Compute $\spht([L(z)])$ via~\cite[Definition~15.7]{EMW26} using the representative $u = L(z) = (z, 1)P_0$ (the height is independent of scaling). At every infinite embedding $\iota : E \hookrightarrow \C$,
-\[
-  \log\|\iota(u)\iota(P_0)^{-1}\|_2 = \log\sqrt{|\iota(z)|^2 + 1} = \log M + \frac{1}{2}\log(1 + M^{-2}) = \frac{1}{12}\log\frac{A}{D} + \frac{1}{2}\log\!\left(1 + \left(\frac{A}{D}\right)^{-1/6}\right).
-\]
+\begin{align*}
+  \log\|\iota(u)\iota(P_0)^{-1}\|_2
+  &= \log\sqrt{|\iota(z)|^2 + 1} = \log M + \frac{1}{2}\log(1 + M^{-2}) \\
+  &= \frac{1}{12}\log\frac{A}{D} + \frac{1}{2}\log\!\left(1 + \left(\frac{A}{D}\right)^{-1/6}\right).
+\end{align*}
 At each finite place $v \mid p$ of $E$, since $P_0 \in \GL_2(\OO_K)$, the $v$-adic sup norm is $\|u\|_v = \max(|z|_v, 1)$. Because $|z|_v = |A/D|_v^{1/12}$ and $\gcd(A, D) = 1$, we have $\|u\|_v = 1$ if $p \nmid D$ and $\|u\|_v = p^{\lambda_p/12}$ if $p \mid D$. Summing over all finite places $v$ using $\sum_{v \mid p} n_v = 1$ contributes $\sum_{p \mid D} \frac{\lambda_p}{12}\log p = \frac{1}{12}\log D$. Adding archimedean and finite contributions cancels $\pm\frac{1}{12}\log D$ and yields
 \[
   \spht([L(z)]) = \frac{1}{12}\log A + \frac{1}{2}\log\!\left(1 + \left(\frac{A}{D}\right)^{-1/6}\right).
@@ -278,7 +282,7 @@ $1 - s_*/6$ & $1 - 1/(3\sqrt{3})$ & $0.807549910270$ \\
 \end{tabular}
 \end{table}
 
-We now record the reduced form of Theorem~\ref{thm:master-rat} with explicit local accounting at $p = 2, 3$ and a uniform monotonicity lemma for checking stability.
+We now put Theorem~\ref{thm:master-rat} into a reduced working form with explicit local accounting at $p = 2, 3$, paired with a monotonicity lemma for verifying stability.
 
 \begin{proposition}[Reduced Rational Inequality and Local $p = 2, 3$ Accounting]\label{prop:reduced}
 Assume~\cite[Theorem~3.5]{EMW26}. Let $A > D \ge 1$ be coprime positive integers, $\varepsilon \in \{+1,-1\}$, and $B = A - \varepsilon D \ge 1$ satisfy Hypotheses~\textup{(a)--(b)} of Theorem~\ref{thm:master-rat} at $b = b_*$. Define the local $p$-loss terms
@@ -342,7 +346,7 @@ Since $A > D \ge 1$, we have $(A/D)^{-1/6} < 1$, so $\log(1 + (A/D)^{-1/6}) < \l
 In~(i), $S_{\mathrm{act}} \ge \log B - K > \log A - K$, so~\eqref{eq:stab-minus} gives $S_{\mathrm{act}} > T_{\mathrm{rat}}(\log A)$. In~(ii), $\log B = \log A + \log(1 - D/A) \ge \log A + \log(1 - r_0^{-1})$, so~\eqref{eq:stab-plus} gives $S_{\mathrm{act}} > T_{\mathrm{rat}}(\log A)$.
 \end{proof}
 
-\section{The Lebesgue--Nagell Equations $x^2 - 2 = y^p$ and $x^2 + D_0 = y^p$}\label{sec:ln}
+\section{The Lebesgue--Nagell Equations \texorpdfstring{$x^2 - 2 = y^p$ and $x^2 + D_0 = y^p$}{x^2 - 2 = y^p and x^2 + D0 = y^p}}\label{sec:ln}
 
 \begin{corollary}[Lebesgue--Nagell Equations]\label{cor:ln}
 Assume~\cite[Theorem~3.5]{EMW26}.
@@ -415,9 +419,11 @@ This function of $D \ge 1$ has derivative proportional to $2 - \frac{1}{12}(\log
 \]
 
 \emph{Bounding $\log A$.} Since $A = |y|^p$ is $p$-full with $p \ge 8$, $\Delta_{12}(A) \le \rho_8\log A = \frac{1}{24}\log A$. Also $\Delta_{12}(D) \le \log\rad_{>3}(D_0)$, $P_{>3}(B) = 1$, and $\Lambda_2 + \Lambda_3 \le L_{2,3}^{\mathrm{gen}}$ by Proposition~\ref{prop:reduced}. Furthermore, since $D/A < 10^{-20}$,
-\[
-  -Y_*\log\!\left(\frac{B}{A}\right) + R_*\log\!\left(1 + \left(\frac{A}{D}\right)^{-1/6}\right) \le -Y_*\log(1 - 10^{-20}) + R_*\log(1 + 10^{-20/6}) = 0.001956\dots < 0.002.
-\]
+\begin{align*}
+  -Y_*\log\!\left(\frac{B}{A}\right) + R_*\log\!\left(1 + \left(\frac{A}{D}\right)^{-1/6}\right)
+  &\le -Y_*\log(1 - 10^{-20}) + R_*\log(1 + 10^{-20/6}) \\
+  &= 0.001956\dots < 0.002.
+\end{align*}
 Hence Proposition~\ref{prop:reduced} gives
 \[
   \left(A_* - \frac{R_*}{24}\right)\log A \le C_0 + L_{2,3}^{\mathrm{gen}} + 0.002 + R_*\log\rad_{>3}(D_0).
@@ -465,9 +471,12 @@ Let $g := \gcd(a x^n, b y^m)$; then $g \mid c$. Set $A := a x^n/g$, $B := b y^m/
 If $A \le 10^{20}(bc)^2$, then~\eqref{eq:pillai-case2} holds. Assume $A > 10^{20}(bc)^2$. Then $A/D \ge A/c > 10^{20} b^2 c \ge 10^{20} > 7{,}300{,}802$, so Hypothesis~(b) of Theorem~\ref{thm:master-rat} holds.
 
 \emph{Off-diagonal absorption when $k = 2$.} Set $u := bc \ge 1$. Since $B < A$, $D \le c$, $A > 10^{20} u^2$, and $c/u^2 = 1/(b^2 c) \le 1/u$, monotonicity of $t \mapsto t^{-1/12}\log t$ for $t > e^{12}$ gives
-\[
-  \frac{4s_*}{M + M^{-1}}S_{\mathrm{act}} < 4s_* c^{1/12} A^{-1/12}\log A < 4s_* (c/u^2)^{1/12} 10^{-20/12}\bigl(20\log 10 + 2\log u\bigr) \le 4s_* (10^{20} u)^{-1/12}\bigl(20\log 10 + 2\log u\bigr).
-\]
+\begin{align*}
+  \frac{4s_*}{M + M^{-1}}S_{\mathrm{act}}
+  &< 4s_* c^{1/12} A^{-1/12}\log A \\
+  &< 4s_* (c/u^2)^{1/12} 10^{-20/12}\bigl(20\log 10 + 2\log u\bigr) \\
+  &\le 4s_* (10^{20} u)^{-1/12}\bigl(20\log 10 + 2\log u\bigr).
+\end{align*}
 Since $20\log 10 > 46 > 24$, the right-hand side is strictly decreasing for $u \ge 1$, so it is bounded by its value at $u = 1$, namely $4.582562\dots < R_*\log 12 = 10.477286\dots$.
 
 \emph{Stability.} If a prime $p > 3$ satisfies $p \parallel B = b y^m/g$, then since $m \ge 2$ gives $v_p(y^m) \in \{0\} \cup [2, \infty)$, we must have $p \mid b$ or $p \mid g$. Because $g \mid c$, every such prime divides $bc$, so $P_{>3}(B) \mid \rad_{>3}(bc)$ and $\log P_{>3}(B) \le \log\rad_{>3}(bc) \le \log(bc)$. Therefore
@@ -475,10 +484,10 @@ Since $20\log 10 > 46 > 24$, the right-hand side is strictly decreasing for $u \
   S_{\mathrm{act}} \ge \log B - \log(bc) - \log 3 - 3\log 2 = \log B - \log(bc) - \log 24.
 \]
 Using $A > 10^{20}(bc)^2$ and $D/A < 10^{-20}$ in Lemma~\ref{lem:stability}(ii), the stability margin is at least
-\[
-  \left(1 - \frac{s_*}{6}\right)(20\log 10) + \left(1 - \frac{s_*}{3}\right)\log(bc) + \log(1 - 10^{-20}) - \log 24 - (2s_*\log 2 + R_*)
-  > 28.193 + 0.615\log(bc) > 0,
-\]
+\begin{align*}
+  &\left(1 - \frac{s_*}{6}\right)(20\log 10) + \left(1 - \frac{s_*}{3}\right)\log(bc) + \log(1 - 10^{-20}) - \log 24 - (2s_*\log 2 + R_*) \\
+  &\qquad > 28.193 + 0.615\log(bc) > 0,
+\end{align*}
 so stability holds for all $a, b, c \ge 1$.
 
 \emph{Local defects and bound.} Let $p > 3$ divide $AD$ (disjoint union of $\{p \mid A\}$ and $\{p \mid D\}$ because $\gcd(A, D) = 1$).
@@ -492,9 +501,11 @@ Because $\gcd(A, D) = 1$, no prime $p > 3$ dividing $ac$ is counted twice, whenc
   \Delta_{12}(A) + \Delta_{12}(D) \le \frac{1}{24}\log A + \log\rad_{>3}(ac).
 \]
 By Proposition~\ref{prop:reduced}, $\Lambda_2 + \Lambda_3 \le L_{2,3}^{\mathrm{gen}}$, while since $D/A < 10^{-20}$,
-\[
-  -Y_*\log\!\left(1 - \frac{D}{A}\right) + R_*\log\!\left(1 + \left(\frac{A}{D}\right)^{-1/6}\right) \le -Y_*\log(1 - 10^{-20}) + R_*\log(1 + 10^{-20/6}) = 0.001956\dots < 0.002.
-\]
+\begin{align*}
+  -Y_*\log\!\left(1 - \frac{D}{A}\right) + R_*\log\!\left(1 + \left(\frac{A}{D}\right)^{-1/6}\right)
+  &\le -Y_*\log(1 - 10^{-20}) + R_*\log(1 + 10^{-20/6}) \\
+  &= 0.001956\dots < 0.002.
+\end{align*}
 Hence Proposition~\ref{prop:reduced} gives
 \[
   \left(A_* - \frac{R_*}{24}\right)\log A \le C_0 + L_{2,3}^{\mathrm{gen}} + 0.002 + Y_*\log\rad_{>3}(bc) + R_*\log\rad_{>3}(ac).
@@ -510,9 +521,12 @@ proving~\eqref{eq:pillai-case2}. Since $a x^n = g A \le c A$ and $b y^m = a x^n 
 If $b y^m \le c$, then $a x^n = b y^m + c \le 2c$, bounding $x, y, m, n$ immediately. Assume now $b y^m > c$, and put $A' := b y^m/g$, $D' := c/g$, $B' := a x^n/g = A' + D'$, and $\varepsilon' := -1$. Then $A' > D' \ge 1$ and $A', B', D'$ are pairwise coprime.
 
 If $A' \le 10^{20}(ac)^2$, then~\eqref{eq:pillai-case3} holds. Assume $A' > 10^{20}(ac)^2$. Then $A'/D' \ge A'/c > 10^{20} a^2 c \ge 10^{20} > 7{,}300{,}802$ (Hypothesis~(b)). Setting $u' := ac \ge 1$, we have $B' = A' + D' < 2A'$, $D' \le c$, and $c/(u')^2 = 1/(a^2 c) \le 1/u'$; by monotonicity of $t \mapsto t^{-1/12}\log(2t)$ for $t > e^{12}/2$,
-\[
-  \frac{4s_*}{M' + (M')^{-1}}S_{\mathrm{act}}' < 4s_* c^{1/12}(A')^{-1/12}\log(2A') \le 4s_* (10^{20} u')^{-1/12}\bigl(\log 2 + 20\log 10 + 2\log u'\bigr) \le 4.651536\dots < R_*\log 12.
-\]
+\begin{align*}
+  \frac{4s_*}{M' + (M')^{-1}}S_{\mathrm{act}}'
+  &< 4s_* c^{1/12}(A')^{-1/12}\log(2A') \\
+  &\le 4s_* (10^{20} u')^{-1/12}\bigl(\log 2 + 20\log 10 + 2\log u'\bigr) \\
+  &\le 4.651536\dots < R_*\log 12.
+\end{align*}
 Every prime $p > 3$ with $p \parallel B' = a x^n/g$ divides $ag \mid ac$ (as $n \ge 2$), so $P_{>3}(B') \mid \rad_{>3}(ac)$ and $S_{\mathrm{act}}' \ge \log B' - \log(ac) - \log 24 > \log A' - \log(ac) - \log 24$. By Lemma~\ref{lem:stability}(i), the stability margin is $> 28.193 + 0.615\log(ac) > 0$. By the same coprimality argument as Case~2, $\Delta_{12}(A') + \Delta_{12}(D') \le \frac{1}{24}\log A' + \log\rad_{>3}(bc)$. Here $Y_*\log(B'/A') > 0$ is favourable, and $R_*\log(1 + (A'/D')^{-1/6}) < 0.002$. Applying Proposition~\ref{prop:reduced} with $\Lambda_2 + \Lambda_3 \le L_{2,3}^{\mathrm{gen}}$ gives
 \[
   \left(A_* - \frac{R_*}{24}\right)\log A' \le C_0 + L_{2,3}^{\mathrm{gen}} + 0.002 + Y_*\log\rad_{>3}(ac) + R_*\log\rad_{>3}(bc),
@@ -520,9 +534,9 @@ Every prime $p > 3$ with $p \parallel B' = a x^n/g$ divides $ag \mid ac$ (as $n 
 proving~\eqref{eq:pillai-case3} and bounding $b y^m = g A' \le c A'$ and $a x^n = b y^m + c$, hence $x, y, m, n$.
 \end{proof}
 
-\section{Uniform Exponent-$2$ Fermat--Catalan Bounds}\label{sec:fc}
+\section{Uniform Exponent-\texorpdfstring{$2$}{2} Fermat--Catalan Bounds}\label{sec:fc}
 
-For fixed $(p, q)$ with $1/p + 1/q < 1/2$, Darmon and Granville~\cite{DarmonGranville1995} proved that $x^p + y^q = z^2$ has only finitely many coprime integer solutions. The rational Kummer inequality yields \emph{uniform} explicit bounds over all exponent pairs $(p, q)$ satisfying $\rho_p + \rho_q < A_*/R_*$, and applies more generally to sums of coprime $p$-full and $q$-full integers.
+For each fixed pair $(p, q)$ with $1/p + 1/q < 1/2$, Darmon and Granville~\cite{DarmonGranville1995} proved that $x^p + y^q = z^2$ has only finitely many coprime integer solutions, whereas uniform bounds across varying exponents have remained open. In the rational Kummer coordinate, every exponent pair $(p, q)$ satisfying $\rho_p + \rho_q < A_*/R_*$ obeys a single explicit bound, and the same argument covers sums of coprime $p$-full and $q$-full integers.
 
 \begin{corollary}[Uniform Exponent-$2$ Fermat--Catalan Bounds]\label{cor:fc}
 Assume~\cite[Theorem~3.5]{EMW26}. Let $p, q \ge 2$ be integers satisfying
@@ -562,7 +576,7 @@ Using $z^2 = A + D < 2A$ gives~\eqref{eq:fc-general}. Evaluating~\eqref{eq:fc-ge
 
 \section{Perfect-Power Leyland Numbers}\label{sec:leyland}
 
-A \emph{Leyland number} has the form $x^y + y^x$ with integers $1 < x \le y$. Notice that the diagonal $x = y$ gives $2x^x$, which is a perfect power infinitely often (for example, $x = y = 2^a$ gives $2^{a \cdot 2^a + 1}$, a perfect power whenever $a \cdot 2^a + 1$ is composite, beginning with $2^2 + 2^2 = 2^3$). For strictly distinct bases $1 < x < y$, we obtain a complete classification conditional only on~\cite[Theorem~3.5]{EMW26}.
+A \emph{Leyland number} is an integer of the form $x^y + y^x$ with $1 < x \le y$. On the diagonal $x = y$, the value $2x^x$ is a perfect power infinitely often (taking $x = y = 2^a$ yields $2^{a \cdot 2^a + 1}$, which is a perfect power whenever $a \cdot 2^a + 1$ is composite, starting with $2^2 + 2^2 = 2^3$). Off the diagonal ($1 < x < y$), Theorem~\ref{thm:master-rat} together with Euler's theorem and Bennett--Chen~\cite{BennettChen2012} gives a complete classification.
 
 \begin{corollary}[Perfect-Power Leyland Numbers]\label{cor:leyland}
 Assume~\cite[Theorem~3.5]{EMW26}. For integers $1 < x < y$ and $r \ge 2$, the equation
@@ -577,7 +591,7 @@ Define the finite box
 \[
   \mathcal{B} := \bigl\{(x, y) \in \Z^2 : 2 \le x \le 11,\; x < y \le 550\bigr\} \cup \bigl\{(x, y) \in \Z^2 : 12 \le x < y \le 400\bigr\},
 \]
-which contains $|\mathcal{B}| = 80{,}901$ pairs. Exhaustive exact integer verification (\texttt{anc/verify\_leyland\_cullen.py}, $3.92\,\mathrm{s}$) confirms that the only pairs $(x, y) \in \mathcal{B}$ for which $x^y + y^x$ is a perfect power $z^r$ ($r \ge 2$) are $(2, 4) \mapsto 2^5$ and $(2, 6) \mapsto 10^2$.
+which contains $|\mathcal{B}| = 80{,}901$ pairs. Running \texttt{anc/verify\_leyland\_cullen.py} ($3.92\,\mathrm{s}$) performs an exhaustive exact integer search over $\mathcal{B}$ and confirms that the only pairs $(x, y) \in \mathcal{B}$ for which $x^y + y^x$ is a perfect power $z^r$ ($r \ge 2$) are $(2, 4) \mapsto 2^5$ and $(2, 6) \mapsto 10^2$.
 
 Suppose now that $(x, y) \notin \mathcal{B}$ satisfies $x^y + y^x = z^r$ with $1 < x < y$ and $r \ge 2$. Since $(2, 3), (2, 4) \in \mathcal{B}$ are excluded and $t \mapsto (\log t)/t$ is strictly decreasing on $(e, \infty)$ with $(\log 2)/2 = (\log 4)/4$, we have $x^y > y^x$. Set
 \[
@@ -676,7 +690,7 @@ Every case outside $\mathcal{B}$ leads to a contradiction, completing the proof.
 
 \section{Cullen and Woodall Numbers}\label{sec:cw}
 
-The \emph{Cullen numbers} $C_n := n \cdot 2^n + 1$ and \emph{Woodall numbers} $W_n := n \cdot 2^n - 1$ ($n \ge 1$) arise naturally as $D = 1$ Kummer shifts of $A = n \cdot 2^n$, where the $2$-adic factor $2^n$ incurs zero defect for $n \ge 24$.
+The \emph{Cullen numbers} $C_n := n \cdot 2^n + 1$ and \emph{Woodall numbers} $W_n := n \cdot 2^n - 1$ ($n \ge 1$) sit directly inside the $D = 1$ slice of Theorem~\ref{thm:master-rat} with $A = n \cdot 2^n$, where the factor $2^n$ incurs zero $2$-adic defect as soon as $n \ge 24$.
 
 \begin{corollary}[Cullen and Woodall Powerful Numbers and Perfect Powers]\label{cor:cw}
 Assume~\cite[Theorem~3.5]{EMW26}.
@@ -707,9 +721,11 @@ Indeed, for every prime $p > 3$ dividing $n$, $v_p(n) \ge 1$ implies $(1 - v_p(n
 \begin{itemize}[leftmargin=2em]
   \item If $3 \nmid n$: since $B$ is powerful ($m_3 \ne 1$), Proposition~\ref{prop:reduced}(i) gives $\Lambda_3 \le R_*\log 3$, while $\Delta_{12}(n) \le \frac{11}{12}\log n$, establishing~\eqref{eq:cw-defect}.
   \item If $3 \mid n$: write $n = 3^e n'$ with $e \ge 1$ and $3 \nmid n'$. Then $\Delta_3 = (3/2 - e/12)_+ \le 17/12$, so $\Lambda_3 \le \frac{17}{12}R_*\log 3$, while $\Delta_{12}(n) = \Delta_{12}(n') \le \frac{11}{12}\log n' = \frac{11}{12}\log n - \frac{11}{12}e\log 3$. Adding gives
-  \[
-    \Lambda_3 + R_*\Delta_{12}(n) \le \left(\frac{17}{12} - \frac{11}{12}e\right)R_*\log 3 + \frac{11}{12}R_*\log n \le \frac{1}{2}R_*\log 3 + \frac{11}{12}R_*\log n < R_*\log 3 + \frac{11}{12}R_*\log n,
-  \]
+  \begin{align*}
+    \Lambda_3 + R_*\Delta_{12}(n)
+    &\le \left(\frac{17}{12} - \frac{11}{12}e\right)R_*\log 3 + \frac{11}{12}R_*\log n \\
+    &\le \frac{1}{2}R_*\log 3 + \frac{11}{12}R_*\log n < R_*\log 3 + \frac{11}{12}R_*\log n,
+  \end{align*}
   again proving~\eqref{eq:cw-defect}.
 \end{itemize}
 
@@ -726,10 +742,10 @@ that is,
   g(n) := A_* n\log 2 - \left(\frac{11}{12}R_* - A_*\right)\log n \le C_0 + R_*\log 3 + 0.001 = 18.188406\dots.
 \end{equation}
 Since $g'(n) = A_*\log 2 - \bigl(\frac{11}{12}R_* - A_*\bigr)/n > 0$ for all $n > 29.483$, $g(n)$ is strictly increasing for $n \ge 30$. Direct $55$-digit evaluation (\texttt{anc/verify\_paper2\_bounds.py}) yields
-\[
-  g(315) - (C_0 + R_*\log 3 + 0.001) = -0.016090\dots, \qquad
-  g(316) - (C_0 + R_*\log 3 + 0.001) = +0.097210\dots > 0.
-\]
+\begin{align*}
+  g(315) - (C_0 + R_*\log 3 + 0.001) &= -0.016090\dots, \\
+  g(316) - (C_0 + R_*\log 3 + 0.001) &= +0.097210\dots > 0.
+\end{align*}
 Hence~\eqref{eq:cw-main} is contradicted for every $n \ge 316$. Evaluating Proposition~\ref{prop:reduced} individually for each $24 \le n \le 315$ using the exact prime factorization of $n$ (\texttt{anc/verify\_paper2\_bounds.py}) rules out all $n > 311$ for $C_n$ and all $n > 313$ for $W_n$.
 
 \medskip
@@ -742,7 +758,11 @@ Part~(ii) of Corollary~\ref{cor:cw} uses Part~(i) only for $n \ge 316$, because 
 
 \section{Computational Verification and Lean~4 Formalization}\label{sec:comp}
 
-All numerical assertions, finite searches, and formal algebraic reductions in this paper are backed by reproducible open-source artifacts accompanying this preprint:
+Every numerical bound, finite search, and algebraic reduction in this paper is independently checked by the accompanying Python scripts (included under \texttt{anc/}) and a Lean~4 / Mathlib formalization, all publicly available at
+\begin{center}
+  \url{https://github.com/robertkohahimn/rational-kummer-diophantine}.
+\end{center}
+Specifically:
 \begin{enumerate}[label=\textup{(\arabic*)}, leftmargin=2em]
   \item \texttt{anc/verify\_paper2\_bounds.py}: $55$-digit \texttt{Decimal} verification (standard library only) of every constant in Table~\ref{tab:constants}, the local $p = 2, 3$ bounds of Proposition~\ref{prop:reduced}, every stability margin in Lemma~\ref{lem:stability} and Corollaries~\ref{cor:ln}--\ref{cor:cw}, every $k = 2$ off-diagonal absorption bound (including the sign-safe enumeration of Regime~2, Subcase~(b), $d \le 80$ finding the unique hit $(216, 486)$), and every exact cutoff and per-$n$ evaluation.
   \item \texttt{anc/verify\_lebesgue\_nagell.py}: exhaustive exact integer verification via \texttt{math.isqrt} of $x^2 - 2 = y^p$ over all $1{,}086{,}792$ odd pairs $(y, p)$ across primes $11 \le p \le 127$ up to $y_{\max}(p) + 1$ ($0.53\,\mathrm{s}$).
@@ -750,7 +770,73 @@ All numerical assertions, finite searches, and formal algebraic reductions in th
   \item \texttt{lean/RationalKummer.lean}: machine-checked Lean~4 / Mathlib formalization (zero \texttt{sorry}s, zero custom axioms) certifying the algebraic identities of the $b_*$ constants, the elementary arithmetic lemmas (Lebesgue--Nagell parity and negativity, Euler's $U^6 + V^6 = z^2$ reduction to $Y^2 = X^3 + 1$, Leyland's $g \mid d^y$ and $d(\log x - 1)$ lower bound, and the Cullen--Woodall $\frac{11}{12}\log n$ defect combination), and the conditional finiteness deductions for generalized Lebesgue--Nagell, generalized Pillai (Cases~2 and~3), uniform exponent-$2$ Fermat--Catalan, and powerful Cullen--Woodall numbers from an explicit formal interface for Proposition~\ref{prop:reduced}.
 \end{enumerate}
 
-\bibliographystyle{amsplain}
-\bibliography{references}
+\begin{thebibliography}{99}
+
+\bibitem{Baker1969}
+A.~Baker,
+\emph{Bounds for the solutions of the hyperelliptic equation},
+Math.\ Proc.\ Cambridge Philos.\ Soc.\ \textbf{65} (1969), no.~2, 439--444.
+
+\bibitem{BennettChen2012}
+M.~A.~Bennett and I.~Chen,
+\emph{Multi-Frey $\mathbb{Q}$-curves and the Diophantine equation $a^2 + b^6 = c^n$},
+Algebra Number Theory \textbf{6} (2012), no.~4, 707--730.
+
+\bibitem{Brindza1984}
+B.~Brindza,
+\emph{On $S$-integral solutions of the equation $y^m = f(x)$},
+Acta Math.\ Hungar.\ \textbf{44} (1984), no.~1--2, 133--139.
+
+\bibitem{Bugeaud1997}
+Y.~Bugeaud,
+\emph{Bounds for the solutions of superelliptic equations},
+Compositio Math.\ \textbf{107} (1997), no.~2, 187--219.
+
+\bibitem{Cohen2007}
+H.~Cohen,
+\emph{Number Theory. Volume~I: Tools and Diophantine Equations},
+Graduate Texts in Mathematics, vol.~239, Springer, New York, 2007.
+
+\bibitem{DarmonGranville1995}
+H.~Darmon and A.~Granville,
+\emph{On the equations $z^m = F(x, y)$ and $A x^p + B y^q = C z^r$},
+Bull.\ London Math.\ Soc.\ \textbf{27} (1995), no.~6, 513--543.
+
+\bibitem{Euler1770}
+L.~Euler,
+\emph{Vollst\"andige Anleitung zur Algebra},
+Kayserliche Academie der Wissenschaften, St.\ Petersburg, 1770.
+
+\bibitem{KatzPratt2026}
+E.~Katz and K.~Pratt,
+\emph{On the Lebesgue--Nagell equation $x^2 - 2 = y^p$},
+Ramanujan J.\ \textbf{69} (2026), no.~3, Paper No.\ 75 (arXiv:2507.12397).
+
+\bibitem{EMW26}
+OpenAI,
+\emph{The Erd\H{o}s--Mollin--Walsh conjecture and gaps in powerful progressions},
+Preprint, December 14, 2026, \url{https://github.com/openai/math}.
+
+\bibitem{EMW26-42}
+OpenAI,
+\emph{Absolute spectral height inequalities on the projective line},
+Preprint, December 14, 2026, \url{https://github.com/openai/math}.
+
+\bibitem{EMW26-43}
+OpenAI,
+\emph{Simultaneous adelic comparison and arithmetic tensor geometry},
+Preprint, December 14, 2026, \url{https://github.com/openai/math}.
+
+\bibitem{Pillai1936}
+S.~S.~Pillai,
+\emph{On $a^x - b^y = c$},
+J.\ Indian Math.\ Soc.\ (N.S.) \textbf{2} (1936), 119--122; correction, ibid.\ \textbf{2} (1937), 215.
+
+\bibitem{Pillai1945}
+S.~S.~Pillai,
+\emph{On the equation $2^x - 3^y = 2^{X} + 3^{Y}$},
+Bull.\ Calcutta Math.\ Soc.\ \textbf{37} (1945), 15--20.
+
+\end{thebibliography}
 
 \end{document}

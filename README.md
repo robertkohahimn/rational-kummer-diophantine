@@ -5,6 +5,7 @@
 This repository contains the arXiv-ready LaTeX preprint, certified 55-digit and exhaustive finite verification scripts, and zero-`sorry` Lean 4 / Mathlib formalization for:
 
 **Rational Kummer Spectral Bounds: Lebesgue–Nagell, Generalized Pillai, Exponent-2 Fermat–Catalan, Leyland Perfect Powers, and Cullen–Woodall Numbers**
+*Minh Khoa Pham* — Hexagon preprint: [`2612.02660v1`](https://hexagonmath.org/abs/2612.02660v1)
 
 ---
 
